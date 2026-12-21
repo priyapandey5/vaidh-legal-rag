@@ -1,0 +1,140 @@
+{
+  "reranker_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+  "splits_rows": 0,
+  "run_1_frozen_rrf60": {
+    "rrf_k": 60,
+    "pool_k": 20,
+    "mean_recall@5": 0.85,
+    "mean_mrr@5": 0.775,
+    "per_query": [
+      {
+        "qid": "Q01",
+        "recall@5": 1.0,
+        "mrr@5": 0.25,
+        "top1": "sc-2438a5933b0f5db1"
+      },
+      {
+        "qid": "Q02",
+        "recall@5": 0.0,
+        "mrr@5": 0.0,
+        "top1": "sc-26aa2adfaf277f30"
+      },
+      {
+        "qid": "Q03",
+        "recall@5": 1.0,
+        "mrr@5": 0.5,
+        "top1": "sc-a2ed0c333c005b26"
+      },
+      {
+        "qid": "Q04",
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "top1": "sc-efbf193a24e75f12"
+      },
+      {
+        "qid": "Q05",
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "top1": "sc-4c4284c9c3e39208"
+      },
+      {
+        "qid": "Q06",
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "top1": "sc-abaf0e20b5b849c1"
+      },
+      {
+        "qid": "Q07",
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "top1": "sc-8fcec41b4f558d04"
+      },
+      {
+        "qid": "Q08",
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "top1": "sc-cda23a965265eca6"
+      },
+      {
+        "qid": "Q09",
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "top1": "statute-contract-extract"
+      },
+      {
+        "qid": "Q10",
+        "recall@5": 0.5,
+        "mrr@5": 1.0,
+        "top1": "sc-ab2a746e4d3deaf9"
+      }
+    ]
+  },
+  "run_2_ablation_rrf20": {
+    "rrf_k": 20,
+    "pool_k": 20,
+    "mean_recall@5": 0.85,
+    "mean_mrr@5": 0.775,
+    "per_query": [
+      {
+        "qid": "Q01",
+        "recall@5": 1.0,
+        "mrr@5": 0.25,
+        "top1": "sc-2438a5933b0f5db1"
+      },
+      {
+        "qid": "Q02",
+        "recall@5": 0.0,
+        "mrr@5": 0.0,
+        "top1": "sc-26aa2adfaf277f30"
+      },
+      {
+        "qid": "Q03",
+        "recall@5": 1.0,
+        "mrr@5": 0.5,
+        "top1": "sc-a2ed0c333c005b26"
+      },
+      {
+        "qid": "Q04",
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "top1": "sc-efbf193a24e75f12"
+      },
+      {
+        "qid": "Q05",
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "top1": "sc-4c4284c9c3e39208"
+      },
+      {
+        "qid": "Q06",
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "top1": "sc-abaf0e20b5b849c1"
+      },
+      {
+        "qid": "Q07",
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "top1": "sc-8fcec41b4f558d04"
+      },
+      {
+        "qid": "Q08",
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "top1": "sc-cda23a965265eca6"
+      },
+      {
+        "qid": "Q09",
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "top1": "statute-contract-extract"
+      },
+      {
+        "qid": "Q10",
+        "recall@5": 0.5,
+        "mrr@5": 1.0,
+        "top1": "sc-ab2a746e4d3deaf9"
+      }
+    ]
+  }
+}

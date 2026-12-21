@@ -1,0 +1,461 @@
+{
+  "total_records": 244,
+  "total_chunks": 6291,
+  "parsed_refs_count": 11,
+  "methods": {
+    "sparse": {
+      "mean_recall@5": 0.95,
+      "mean_mrr@5": 0.875,
+      "per_query": [
+        {
+          "qid": "Q01",
+          "refs": [
+            "sc-796c056cd27c4167"
+          ],
+          "recall@5": 1.0,
+          "mrr@5": 1.0,
+          "top5": [
+            "sc-796c056cd27c4167",
+            "sc-7e4e483983b04ca5",
+            "sc-a2ed0c333c005b26",
+            "sc-2438a5933b0f5db1",
+            "sc-26aa2adfaf277f30"
+          ]
+        },
+        {
+          "qid": "Q02",
+          "refs": [
+            "sc-7e4e483983b04ca5"
+          ],
+          "recall@5": 1.0,
+          "mrr@5": 0.25,
+          "top5": [
+            "sc-2438a5933b0f5db1",
+            "sc-a2ed0c333c005b26",
+            "sc-26aa2adfaf277f30",
+            "sc-7e4e483983b04ca5",
+            "sc-796c056cd27c4167"
+          ]
+        },
+        {
+          "qid": "Q03",
+          "refs": [
+            "sc-2438a5933b0f5db1"
+          ],
+          "recall@5": 1.0,
+          "mrr@5": 0.5,
+          "top5": [
+            "sc-a2ed0c333c005b26",
+            "sc-2438a5933b0f5db1",
+            "sc-26aa2adfaf277f30"
+          ]
+        },
+        {
+          "qid": "Q04",
+          "refs": [
+            "sc-efbf193a24e75f12"
+          ],
+          "recall@5": 1.0,
+          "mrr@5": 1.0,
+          "top5": [
+            "sc-efbf193a24e75f12",
+            "sc-ab2a746e4d3deaf9",
+            "sc-d49d61fc4803b680"
+          ]
+        },
+        {
+          "qid": "Q05",
+          "refs": [
+            "sc-4c4284c9c3e39208"
+          ],
+          "recall@5": 1.0,
+          "mrr@5": 1.0,
+          "top5": [
+            "sc-4c4284c9c3e39208",
+            "sc-abaf0e20b5b849c1",
+            "sc-d49d61fc4803b680",
+            "sc-ab2a746e4d3deaf9",
+            "sc-71a194b827fe7b96"
+          ]
+        },
+        {
+          "qid": "Q06",
+          "refs": [
+            "sc-abaf0e20b5b849c1"
+          ],
+          "recall@5": 1.0,
+          "mrr@5": 1.0,
+          "top5": [
+            "sc-abaf0e20b5b849c1",
+            "sc-b054af6aaabcea54",
+            "sc-f779aac6b4d00d4a",
+            "sc-d49d61fc4803b680"
+          ]
+        },
+        {
+          "qid": "Q07",
+          "refs": [
+            "sc-8fcec41b4f558d04"
+          ],
+          "recall@5": 1.0,
+          "mrr@5": 1.0,
+          "top5": [
+            "sc-8fcec41b4f558d04",
+            "sc-03d72be4fab2889e",
+            "sc-bb8a46fc76b55876",
+            "sc-e81b93f8b137786f"
+          ]
+        },
+        {
+          "qid": "Q08",
+          "refs": [
+            "sc-cda23a965265eca6"
+          ],
+          "recall@5": 1.0,
+          "mrr@5": 1.0,
+          "top5": [
+            "sc-cda23a965265eca6",
+            "sc-6bad088d09bc41c0",
+            "sc-f779aac6b4d00d4a",
+            "sc-abaf0e20b5b849c1",
+            "sc-4c4284c9c3e39208"
+          ]
+        },
+        {
+          "qid": "Q09",
+          "refs": [
+            "statute-contract-extract"
+          ],
+          "recall@5": 1.0,
+          "mrr@5": 1.0,
+          "top5": [
+            "statute-contract-extract",
+            "statute-arbitration-extract",
+            "statute-limitation-extract"
+          ]
+        },
+        {
+          "qid": "Q10",
+          "refs": [
+            "sc-ab2a746e4d3deaf9",
+            "sc-efbf193a24e75f12"
+          ],
+          "recall@5": 0.5,
+          "mrr@5": 1.0,
+          "top5": [
+            "sc-ab2a746e4d3deaf9",
+            "sc-d49d61fc4803b680",
+            "sc-abaf0e20b5b849c1"
+          ]
+        }
+      ]
+    },
+    "dense": {
+      "mean_recall@5": 0.95,
+      "mean_mrr@5": 0.7083,
+      "per_query": [
+        {
+          "qid": "Q01",
+          "refs": [
+            "sc-796c056cd27c4167"
+          ],
+          "recall@5": 1.0,
+          "mrr@5": 0.25,
+          "top5": [
+            "sc-2438a5933b0f5db1",
+            "sc-7e4e483983b04ca5",
+            "sc-a2ed0c333c005b26",
+            "sc-796c056cd27c4167",
+            "sc-26aa2adfaf277f30"
+          ]
+        },
+        {
+          "qid": "Q02",
+          "refs": [
+            "sc-7e4e483983b04ca5"
+          ],
+          "recall@5": 1.0,
+          "mrr@5": 0.25,
+          "top5": [
+            "sc-26aa2adfaf277f30",
+            "sc-2438a5933b0f5db1",
+            "sc-a2ed0c333c005b26",
+            "sc-7e4e483983b04ca5",
+            "sc-796c056cd27c4167"
+          ]
+        },
+        {
+          "qid": "Q03",
+          "refs": [
+            "sc-2438a5933b0f5db1"
+          ],
+          "recall@5": 1.0,
+          "mrr@5": 0.3333,
+          "top5": [
+            "sc-26aa2adfaf277f30",
+            "sc-a2ed0c333c005b26",
+            "sc-2438a5933b0f5db1",
+            "sc-7e4e483983b04ca5",
+            "sc-796c056cd27c4167"
+          ]
+        },
+        {
+          "qid": "Q04",
+          "refs": [
+            "sc-efbf193a24e75f12"
+          ],
+          "recall@5": 1.0,
+          "mrr@5": 1.0,
+          "top5": [
+            "sc-efbf193a24e75f12",
+            "sc-ab2a746e4d3deaf9",
+            "sc-d49d61fc4803b680",
+            "sc-2438a5933b0f5db1",
+            "sc-a2ed0c333c005b26"
+          ]
+        },
+        {
+          "qid": "Q05",
+          "refs": [
+            "sc-4c4284c9c3e39208"
+          ],
+          "recall@5": 1.0,
+          "mrr@5": 1.0,
+          "top5": [
+            "sc-4c4284c9c3e39208",
+            "sc-d49d61fc4803b680",
+            "sc-ab2a746e4d3deaf9",
+            "sc-abaf0e20b5b849c1",
+            "sc-2438a5933b0f5db1"
+          ]
+        },
+        {
+          "qid": "Q06",
+          "refs": [
+            "sc-abaf0e20b5b849c1"
+          ],
+          "recall@5": 1.0,
+          "mrr@5": 1.0,
+          "top5": [
+            "sc-abaf0e20b5b849c1",
+            "sc-d49d61fc4803b680",
+            "sc-f779aac6b4d00d4a",
+            "sc-ab2a746e4d3deaf9",
+            "sc-4c4284c9c3e39208"
+          ]
+        },
+        {
+          "qid": "Q07",
+          "refs": [
+            "sc-8fcec41b4f558d04"
+          ],
+          "recall@5": 1.0,
+          "mrr@5": 1.0,
+          "top5": [
+            "sc-8fcec41b4f558d04",
+            "sc-03d72be4fab2889e",
+            "sc-bc16a238af94de98",
+            "sc-fd3ffa5f4f8b0112",
+            "sc-eca0bff456758075"
+          ]
+        },
+        {
+          "qid": "Q08",
+          "refs": [
+            "sc-cda23a965265eca6"
+          ],
+          "recall@5": 1.0,
+          "mrr@5": 1.0,
+          "top5": [
+            "sc-cda23a965265eca6",
+            "sc-f779aac6b4d00d4a",
+            "sc-ab2a746e4d3deaf9",
+            "sc-2438a5933b0f5db1",
+            "sc-d49d61fc4803b680"
+          ]
+        },
+        {
+          "qid": "Q09",
+          "refs": [
+            "statute-contract-extract"
+          ],
+          "recall@5": 1.0,
+          "mrr@5": 1.0,
+          "top5": [
+            "statute-contract-extract",
+            "statute-limitation-extract",
+            "statute-arbitration-extract"
+          ]
+        },
+        {
+          "qid": "Q10",
+          "refs": [
+            "sc-ab2a746e4d3deaf9",
+            "sc-efbf193a24e75f12"
+          ],
+          "recall@5": 0.5,
+          "mrr@5": 0.25,
+          "top5": [
+            "sc-abaf0e20b5b849c1",
+            "sc-d66523f43dc503da",
+            "sc-4fc4925dc9342cd1",
+            "sc-ab2a746e4d3deaf9",
+            "sc-d49d61fc4803b680"
+          ]
+        }
+      ]
+    },
+    "hybrid": {
+      "mean_recall@5": 0.95,
+      "mean_mrr@5": 0.7783,
+      "per_query": [
+        {
+          "qid": "Q01",
+          "refs": [
+            "sc-796c056cd27c4167"
+          ],
+          "recall@5": 1.0,
+          "mrr@5": 0.2,
+          "top5": [
+            "sc-7e4e483983b04ca5",
+            "sc-a2ed0c333c005b26",
+            "sc-2438a5933b0f5db1",
+            "sc-26aa2adfaf277f30",
+            "sc-796c056cd27c4167"
+          ]
+        },
+        {
+          "qid": "Q02",
+          "refs": [
+            "sc-7e4e483983b04ca5"
+          ],
+          "recall@5": 1.0,
+          "mrr@5": 0.25,
+          "top5": [
+            "sc-a2ed0c333c005b26",
+            "sc-26aa2adfaf277f30",
+            "sc-2438a5933b0f5db1",
+            "sc-7e4e483983b04ca5",
+            "sc-796c056cd27c4167"
+          ]
+        },
+        {
+          "qid": "Q03",
+          "refs": [
+            "sc-2438a5933b0f5db1"
+          ],
+          "recall@5": 1.0,
+          "mrr@5": 0.3333,
+          "top5": [
+            "sc-a2ed0c333c005b26",
+            "sc-26aa2adfaf277f30",
+            "sc-2438a5933b0f5db1",
+            "sc-7e4e483983b04ca5",
+            "sc-796c056cd27c4167"
+          ]
+        },
+        {
+          "qid": "Q04",
+          "refs": [
+            "sc-efbf193a24e75f12"
+          ],
+          "recall@5": 1.0,
+          "mrr@5": 1.0,
+          "top5": [
+            "sc-efbf193a24e75f12",
+            "sc-ab2a746e4d3deaf9",
+            "sc-d49d61fc4803b680"
+          ]
+        },
+        {
+          "qid": "Q05",
+          "refs": [
+            "sc-4c4284c9c3e39208"
+          ],
+          "recall@5": 1.0,
+          "mrr@5": 1.0,
+          "top5": [
+            "sc-4c4284c9c3e39208",
+            "sc-d49d61fc4803b680",
+            "sc-abaf0e20b5b849c1",
+            "sc-ab2a746e4d3deaf9",
+            "sc-71a194b827fe7b96"
+          ]
+        },
+        {
+          "qid": "Q06",
+          "refs": [
+            "sc-abaf0e20b5b849c1"
+          ],
+          "recall@5": 1.0,
+          "mrr@5": 1.0,
+          "top5": [
+            "sc-abaf0e20b5b849c1",
+            "sc-f779aac6b4d00d4a",
+            "sc-2a0201a6338e4e2f",
+            "sc-d49d61fc4803b680"
+          ]
+        },
+        {
+          "qid": "Q07",
+          "refs": [
+            "sc-8fcec41b4f558d04"
+          ],
+          "recall@5": 1.0,
+          "mrr@5": 1.0,
+          "top5": [
+            "sc-8fcec41b4f558d04",
+            "sc-af6eccb2791bee1c",
+            "sc-03d72be4fab2889e",
+            "sc-bc16a238af94de98",
+            "sc-fd3ffa5f4f8b0112"
+          ]
+        },
+        {
+          "qid": "Q08",
+          "refs": [
+            "sc-cda23a965265eca6"
+          ],
+          "recall@5": 1.0,
+          "mrr@5": 1.0,
+          "top5": [
+            "sc-cda23a965265eca6",
+            "sc-f779aac6b4d00d4a",
+            "sc-ab2a746e4d3deaf9",
+            "sc-abaf0e20b5b849c1",
+            "sc-6bad088d09bc41c0"
+          ]
+        },
+        {
+          "qid": "Q09",
+          "refs": [
+            "statute-contract-extract"
+          ],
+          "recall@5": 1.0,
+          "mrr@5": 1.0,
+          "top5": [
+            "statute-contract-extract",
+            "statute-limitation-extract",
+            "statute-arbitration-extract"
+          ]
+        },
+        {
+          "qid": "Q10",
+          "refs": [
+            "sc-ab2a746e4d3deaf9",
+            "sc-efbf193a24e75f12"
+          ],
+          "recall@5": 0.5,
+          "mrr@5": 1.0,
+          "top5": [
+            "sc-ab2a746e4d3deaf9",
+            "sc-1960f26d3bf0e07d",
+            "sc-2438a5933b0f5db1",
+            "sc-d49d61fc4803b680",
+            "sc-abaf0e20b5b849c1"
+          ]
+        }
+      ]
+    }
+  }
+}

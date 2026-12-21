@@ -1,0 +1,28 @@
+{
+  "isolation_ok": true,
+  "matter_a_docs": [
+    "a_pet",
+    "a_resp_v1",
+    "a_resp_v2"
+  ],
+  "matter_b_docs": [
+    "b_note",
+    "b_resp"
+  ],
+  "version_check_preserved_citation": {
+    "requested_doc_id": "a_resp_v1",
+    "opened_doc_id": "a_resp_v1",
+    "version": 1,
+    "has_newer_version": true,
+    "latest_doc_id": "a_resp_v2",
+    "duplicate_of": null
+  },
+  "elapsed_sec": 0.0761,
+  "rss_mb": 47.64,
+  "failure_diagnostic": {
+    "simulated_failure": "missing_dense_cache_or_ocr_engine",
+    "graceful_fallback": "bm25_sparse_search_and_native_text_preserved",
+    "corpus_chunks_present": true,
+    "dense_cache_present": true
+  }
+}

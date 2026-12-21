@@ -1,0 +1,125 @@
+{
+  "chosen_queries": [
+    "Q09",
+    "Q01",
+    "Q02"
+  ],
+  "graph_doc_ids": [
+    "statute-arbitration-extract",
+    "statute-contract-extract",
+    "statute-limitation-extract",
+    "sc-03d72be4fab2889e",
+    "sc-04aa1bcb8d622040",
+    "sc-053834f2b5372087",
+    "sc-05ba6395aafad5d9",
+    "sc-073574ab2cfb2aae",
+    "sc-0e410fd32f88f37a",
+    "sc-0e96f9608e11acb1",
+    "sc-1092492e858b2ace",
+    "sc-10cf092d7ab21198",
+    "sc-796c056cd27c4167",
+    "sc-7e4e483983b04ca5"
+  ],
+  "nodes": 101,
+  "edges": 118,
+  "sample_paths": [
+    [
+      "sc-03d72be4fab2889e",
+      "Section 3",
+      "statute-arbitration-extract"
+    ],
+    [
+      "sc-04aa1bcb8d622040",
+      "Section 3",
+      "statute-arbitration-extract"
+    ],
+    [
+      "sc-053834f2b5372087",
+      "Section 3",
+      "statute-arbitration-extract"
+    ],
+    [
+      "sc-05ba6395aafad5d9",
+      "Section 32",
+      "statute-arbitration-extract"
+    ],
+    [
+      "sc-05ba6395aafad5d9",
+      "Section 32",
+      "statute-contract-extract"
+    ],
+    [
+      "sc-073574ab2cfb2aae",
+      "Section 3",
+      "statute-arbitration-extract"
+    ]
+  ],
+  "edge_evidence_sample": [
+    {
+      "node": "statute-arbitration-extract",
+      "section": "Section 25",
+      "type": "statute",
+      "support": "t. (9) Where this Part, other than clause (a) of section 25 or clause (a) of sub-section (2) of section 32, refers to a claim, it shall also apply t"
+    },
+    {
+      "node": "statute-arbitration-extract",
+      "section": "Section 32",
+      "type": "statute",
+      "support": "of section 25 or clause (a) of sub-section (2) of section 32, refers to a claim, it shall also apply to a counterclaim, and where it refers to a defe"
+    },
+    {
+      "node": "statute-arbitration-extract",
+      "section": "Section 3",
+      "type": "statute",
+      "support": "of the agreement; or 1. Ins. by Act 3 of 2016, s. 3 (w. e. f. 23-10-2015). IndiaCode 10 (c) an exchange of statements of claim and defe"
+    },
+    {
+      "node": "statute-arbitration-extract",
+      "section": "Section 8A",
+      "type": "statute",
+      "support": "ammu and Kashmir and Ladakh (UTs).— Insertion of section 8A and section 8B.—After section 8, insert the following sections, namely:– “8A. Power of t"
+    },
+    {
+      "node": "statute-arbitration-extract",
+      "section": "Section 8B",
+      "type": "statute",
+      "support": "r and Ladakh (UTs).— Insertion of section 8A and section 8B.—After section 8, insert the following sections, namely:– “8A. Power of the court, seize"
+    },
+    {
+      "node": "statute-arbitration-extract",
+      "section": "Section 8",
+      "type": "statute",
+      "support": ".— Insertion of section 8A and section 8B.—After section 8, insert the following sections, namely:– “8A. Power of the court, seized of petitions un"
+    },
+    {
+      "node": "statute-arbitration-extract",
+      "section": "Section 4",
+      "type": "statute",
+      "support": "of the settlement; 1. Subs. by Act 3 of 2016, s. 4, for sub-section (1) (w. e. f. 23-10-2015). 2. Ins. by s. 4, ibid. (w.e.f. 23-10-2015)."
+    },
+    {
+      "node": "statute-arbitration-extract",
+      "section": "Section 4",
+      "type": "statute",
+      "support": "ub-section (1) (w. e. f. 23-10-2015). 2. Ins. by s. 4, ibid. (w.e.f. 23-10-2015). IndiaCode"
+    },
+    {
+      "node": "statute-contract-extract",
+      "section": "Section 70",
+      "type": "statute",
+      "support": "1. As to suits by minors under s. 70 in Presidency Small Cause Courts, see the Presidency Small Cause Courts Act, 1882 (15 o"
+    },
+    {
+      "node": "statute-contract-extract",
+      "section": "Section 32",
+      "type": "statute",
+      "support": "ency Small Cause Courts Act, 1882 (15 of 1882), s. 32. 2. See ss. 151 and 152, infra. IndiaCode 30 Illustrations (a)A contracts to sell"
+    }
+  ],
+  "graph_off_vs_on": {
+    "metric_note": "Subgraph evaluated on public corpus only; private client A/B files excluded.",
+    "baseline_hybrid_recall_at_5": 0.95,
+    "baseline_hybrid_mrr_at_5": 0.7783,
+    "graph_on_status": "paths_verified_for_statute_arbitration_extract"
+  }
+}

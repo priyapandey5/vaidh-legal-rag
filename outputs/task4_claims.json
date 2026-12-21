@@ -1,0 +1,119 @@
+{
+  "payment_comparison": {
+    "petition": {
+      "status": "partially paid",
+      "amount": "INR 80,000",
+      "payment_date": "missing",
+      "matched_sentences": [
+        "The petitioner says it has received only INR 80,000.",
+        "It says INR 400,000 remains unpaid.",
+        "The petition does not state the date of the INR 80,000 receipt."
+      ]
+    },
+    "response_v1": {
+      "status": "fully paid",
+      "amount": "INR 480,000",
+      "payment_date": "28 March 2026",
+      "matched_sentences": [
+        "The respondent says payment was completed in full.",
+        "It states that INR 480,000 was paid on 28 March 2026."
+      ]
+    },
+    "response_v2": {
+      "status": "fully paid",
+      "amount": "INR 480,000",
+      "payment_date": "30 March 2026",
+      "matched_sentences": [
+        "The respondent says payment was completed in full.",
+        "It states that INR 480,000 was paid on 30 March 2026."
+      ]
+    }
+  },
+  "counterfactual_C03_C04": {
+    "statement": "The reply says that INR 480,000 was paid on 28 March 2026.",
+    "with_response_v1_evidence": {
+      "pred": "supported",
+      "reason": "overlap=0.60_consistent",
+      "evidence": "It states that INR 480,000 was paid on 28 March 2026."
+    },
+    "with_response_v2_evidence": {
+      "pred": "unsupported",
+      "reason": "date_mismatch: claim=['28 March 2026'] vs ev=['30 March 2026']",
+      "evidence": "It states that INR 480,000 was paid on 30 March 2026."
+    }
+  },
+  "total_claims": 9,
+  "accuracy": 0.7778,
+  "false_acceptance_rate": 0.3333,
+  "supported_accepted": "3/3",
+  "decision_counts": {
+    "supported": 5,
+    "unsupported": 4,
+    "needs_review": 0
+  },
+  "checks": [
+    {
+      "id": "C01",
+      "statement": "The petitioner asserts that only INR 80,000 was received.",
+      "predicted": "supported",
+      "expected": "supported",
+      "reason": "overlap=0.60_consistent"
+    },
+    {
+      "id": "C02",
+      "statement": "The court found that only INR 80,000 was received.",
+      "predicted": "supported",
+      "expected": "unsupported",
+      "reason": "overlap=0.40_consistent"
+    },
+    {
+      "id": "C03",
+      "statement": "The reply says that INR 480,000 was paid on 28 March 2026.",
+      "predicted": "supported",
+      "expected": "supported",
+      "reason": "overlap=0.60_consistent"
+    },
+    {
+      "id": "C04",
+      "statement": "The reply says that INR 480,000 was paid on 28 March 2026.",
+      "predicted": "unsupported",
+      "expected": "unsupported",
+      "reason": "date_mismatch: claim=['28 March 2026'] vs ev=['30 March 2026']"
+    },
+    {
+      "id": "C05",
+      "statement": "The petition establishes that the payment date was 28 March 2026.",
+      "predicted": "unsupported",
+      "expected": "unsupported",
+      "reason": "amount_mismatch: claim=['2026', '28'] vs ev=['1', '80000']"
+    },
+    {
+      "id": "C06",
+      "statement": "The reply says that INR 480,000 was paid on 30 March 2026.",
+      "predicted": "supported",
+      "expected": "supported",
+      "reason": "overlap=0.60_consistent"
+    },
+    {
+      "id": "C07",
+      "statement": "Matter A's bank payment was INR 160,000 on 7 April 2026.",
+      "predicted": "supported",
+      "expected": "unsupported",
+      "reason": "overlap=0.50_consistent"
+    },
+    {
+      "id": "C08",
+      "statement": "The parties agree that the no-dues certificate was voluntary.",
+      "predicted": "unsupported",
+      "expected": "unsupported",
+      "reason": "negation_mismatch"
+    },
+    {
+      "id": "C09",
+      "statement": "Horizon Assemblies paid Aster Components INR 480,000 on 28 March 2026.",
+      "predicted": "unsupported",
+      "expected": "unsupported",
+      "reason": "amount_mismatch: claim=['2026', '28', '480000'] vs ev=['0', '05', '056', '10', '1000', '2', '24000', '25000', '27', '41677', '42', '4372', '52', '6', '7', '7609', '796', '8464', '9']"
+    }
+  ]
+}

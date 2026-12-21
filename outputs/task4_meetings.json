@@ -1,0 +1,90 @@
+{
+  "dataset_dir": "Applied_AI_Student_Pack\\data\\meetings",
+  "sample_transcript": "Applied_AI_Student_Pack\\data\\meetings\\client_a_meeting.txt",
+  "metrics": {
+    "classes": [
+      "ACTION_ITEM",
+      "DEADLINE",
+      "DECISION",
+      "DOCUMENT_STATUS",
+      "FACT",
+      "LEGAL_INTERPRETATION",
+      "LEGAL_REFERENCE",
+      "OPEN_QUESTION",
+      "OTHER",
+      "RECOMMENDATION",
+      "RISK",
+      "SCHEDULED_EVENT"
+    ],
+    "num_classes": 12,
+    "train_samples": 3893,
+    "val_samples": 316,
+    "test_samples": 337,
+    "val_acc": 0.6962,
+    "val_macro_f1": 0.7022,
+    "test_acc": 0.724,
+    "test_macro_f1": 0.7513
+  },
+  "meeting_minutes_sample": [
+    {
+      "line": "Synthetic client A preparation meeting",
+      "predicted_role": "RECOMMENDATION"
+    },
+    {
+      "line": "SYNTHETIC ASSESSMENT TRANSCRIPT. Fictional people and events; not a real client meeting.",
+      "predicted_role": "OTHER"
+    },
+    {
+      "line": "Meeting date: 7 April 2026. Speakers: Nisha (lawyer), Arjun (researcher), Meera (client representative).",
+      "predicted_role": "DEADLINE"
+    },
+    {
+      "line": "[M01] Nisha: This is a preparation meeting about Aster Components and invoice INV-2026-017. Our purpose is to organise the file, not decide ",
+      "predicted_role": "OTHER"
+    },
+    {
+      "line": "[M02] Meera: The invoice total is INR 480,000. I can explain how the finance folder is organised, but I have not checked the bank records my",
+      "predicted_role": "DOCUMENT_STATUS"
+    },
+    {
+      "line": "[M03] Arjun: The original reply puts the payment on 28 March 2026. The corrected reply puts it on 30 March 2026. Those are different copies ",
+      "predicted_role": "DEADLINE"
+    },
+    {
+      "line": "[M04] Nisha: Agreed. Decision: we will use the corrected reply as the current response for our working comparison and retain the original fo",
+      "predicted_role": "DECISION"
+    },
+    {
+      "line": "[M05] Meera: I will collect the bank statement entries and any payment advice relating to this invoice and send them to Nisha by 10 April 20",
+      "predicted_role": "ACTION_ITEM"
+    },
+    {
+      "line": "[M06] Arjun: The petition also mentions a no-dues certificate. For this meeting, that means a document saying no further amount is owed. The",
+      "predicted_role": "DECISION"
+    },
+    {
+      "line": "[M07] Nisha: Decision: the research note must include material that helps and material that limits a further payment claim, where the suppli",
+      "predicted_role": "ACTION_ITEM"
+    },
+    {
+      "line": "[M08] Arjun: I accept that action. I will keep the note short and include the source passages, not just case names. I will distinguish what ",
+      "predicted_role": "ACTION_ITEM"
+    },
+    {
+      "line": "[M09] Nisha: We also need someone to ask for a readable copy of the signed no-dues certificate. I am recording this as an action, but we hav",
+      "predicted_role": "DECISION"
+    },
+    {
+      "line": "[M10] Meera: Could we send a demand letter tomorrow? That is a suggestion for discussion, not a commitment from me. We have not checked the ",
+      "predicted_role": "DOCUMENT_STATUS"
+    },
+    {
+      "line": "[M11] Nisha: We have not agreed to send a demand letter, and no one is authorised by this meeting to send one. Decision: keep any draft for ",
+      "predicted_role": "DECISION"
+    },
+    {
+      "line": "[M12] Arjun: I will update the comparison table and list the remaining evidence gaps after the bank material arrives. We have not set a dead",
+      "predicted_role": "ACTION_ITEM"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "required_inputs_version": "applied-ai-assessment-five-days-v13",
+  "docs_ingested": 10,
+  "hi_dup_of": "hi_contract",
+  "a_resp_v1_link": {
+    "requested_doc_id": "a_resp_v1",
+    "opened_doc_id": "a_resp_v1",
+    "version": 1,
+    "has_newer_version": true,
+    "latest_doc_id": "a_resp_v2",
+    "duplicate_of": null
+  },
+  "ocr_report": [
+    {
+      "doc_key": "en_scan",
+      "page": 1,
+      "method": "rapidocr_onnxruntime",
+      "cer": 0.0314,
+      "extracted_chars": 309
+    },
+    {
+      "doc_key": "hi_scan",
+      "page": 1,
+      "method": "rapidocr_onnxruntime",
+      "cer": 0.8893,
+      "extracted_chars": 53
+    }
+  ],
+  "corpus_chunks": 6291,
+  "unique_corpus_docs_in_chunks": 244
+}
